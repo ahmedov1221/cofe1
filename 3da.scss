@@ -1,0 +1,263 @@
+*{
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.wrapper{
+    width: 1282px;
+    height: 4642px;
+    margin: 0 auto;
+    border: 1px solid rgb(255, 252, 252);
+
+.nav{
+    display: flex;
+    margin-bottom: 30px;
+    &__ul{
+        display: flex;
+        margin-left: 670px;
+        gap: 40px;
+        &__li{
+            &__a{
+            color: rgb(74, 74, 74);
+        }
+        }
+
+    }
+
+}
+
+.diva{
+    width: 1280px;
+    height: 450px;
+    margin-bottom: 160px;
+    padding-left: 90px;
+    padding-top: 90px;
+    &__h1{
+        color: white;
+        font-size: 72px;
+        line-height: 50px;
+    }
+    &__p{
+        color: white;
+        font-size: 16px;
+    }
+}
+
+
+
+.process {
+  background: linear-gradient(90deg, #2c343e, #1d2530);
+  padding: 100px 80px;
+  border-radius: 10px;
+  color: white;
+
+  &__container {
+    position: relative;
+  }
+
+  &__line {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 870px;
+    height: 2px;
+    background: #fdd6ba;
+  }
+
+  &__steps {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__step {
+    max-width: 280px;
+    position: relative;
+  }
+
+  &__circle {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #0e8784;
+    border-radius: 50%;
+    background: transparent;
+    margin-bottom: 40px;
+  }
+
+  &__number {
+    font-size: 48px;
+    color: #fdd6ba;
+    margin-bottom: 20px;
+  }
+
+  &__title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  &__text {
+    color: #cfcfcf;
+    line-height: 1.6;
+  }
+}
+
+
+.plan {
+  padding: 100px 0;
+
+  &__container {
+    display: flex;
+    gap: 120px;
+  }
+
+  &__sidebar {
+    width: 250px;
+  }
+
+  &__content {
+    flex: 1;
+  }
+}
+
+.steps {
+  list-style: none;
+
+  &__item {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    color: #999;
+    font-weight: 700;
+
+    span {
+      margin-right: 10px;
+      color: #0e8784;
+    }
+
+    &--active {
+      color: #333;
+    }
+  }
+}
+
+.question {
+  margin-bottom: 90px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+
+  &__title {
+    font-size: 32px;
+  }
+
+  &__options {
+    display: flex;
+    gap: 20px;
+  }
+}
+
+.option-card {
+  width: 220px;
+  padding: 30px;
+  border-radius: 8px;
+  background: #f4f1eb;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &__title {
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  &__text {
+    font-size: 14px;
+    color: #666;
+  }
+
+  &:hover {
+    background: #fdd6ba;
+  }
+
+  &--active {
+    background: #0e8784;
+    color: white;
+
+    .option-card__text {
+      color: white;
+    }
+  }
+}
+$order-bg-start: #2c3440;
+$order-bg-end: #111827;
+$accent: #2ec4b6;
+$text-color: #ffffff;
+
+.order-summary {
+  background: linear-gradient(135deg, $order-bg-start, $order-bg-end);
+  padding: 24px 32px;
+  border-radius: 10px;
+  max-width: 650px;
+  margin-left: 350px;
+
+  &__text {
+    color: $text-color;
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 500;
+  }
+
+  .highlight {
+    color: $accent;
+    font-weight: 700;
+  }
+}
+    .btn1{
+        width: 227px;
+        height: 56px;
+        background: #66D2CF;
+        border-radius: 6px;
+        border: 0px;
+        font-size: 18px;
+        color: white;
+        margin-top: 29px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-top: 180px;
+        margin-left: 840px;
+    }
+.btt{
+    width: 1282px;
+    height: 100px;
+    border: 2px solid #2C343E;
+    background: #2C343E;
+    margin-top: 40px;
+    .nav{
+    display: flex;
+    margin-left: 60px;
+    &__img1{
+        width: 250px;
+        height: 25px;
+        margin-top: 30px;
+        margin-left: 20px;
+    }
+    &__ul{
+        display: flex;
+        margin-left: 60px;
+        margin-top: 37px;
+        gap: 40px;
+        &__li{
+            &__a{
+            color: rgb(74, 74, 74);
+        }
+        }
+
+    }
+    &__img2{
+        width: 120px;
+        height: 20px;
+        margin-top: 37px;
+        margin-left: 370px;
+    }
+    } 
+}
+}

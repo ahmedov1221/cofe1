@@ -1,0 +1,200 @@
+*{
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.wrapper{
+    width: 1282px;
+    height: 3642px;
+    margin: 0 auto;
+    border: 1px solid rgb(255, 252, 252);
+
+.nav{
+    display: flex;
+    margin-bottom: 30px;
+    &__ul{
+        display: flex;
+        margin-left: 670px;
+        gap: 40px;
+        &__li{
+            &__a{
+            color: rgb(74, 74, 74);
+        }
+        }
+
+    }
+
+}
+.heder{
+    width:1280px ;
+    height: 600px;
+    padding-top: 30px;
+    padding-left: 90px;
+    &__h1{
+        font-size: 70px;
+        color: rgb(255, 255, 255);
+    }
+    &__p{
+        color: rgb(198, 196, 196);
+    }
+    .btn1{
+        width: 217px;
+        height: 56px;
+        background: #66D2CF;
+        border-radius: 6px;
+        border: 0px;
+        font-size: 18px;
+        color: white;
+        margin-top: 29px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+}
+.stn{
+    &__img1{
+        margin: 0px 110px;
+        margin-top: 99px;
+    }
+    &__diva{
+        margin: 0px 110px;
+        width: 1100px;
+        display: flex;
+        gap: 75px;
+        &__div1{
+            width: 200px;
+            font-size: 13px;
+            text-align: center;
+        }
+    }
+}
+.wcu{
+    width: 1250px;
+    height: 700px;
+    margin:auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: rgb(32, 31, 31);
+    margin-top: 110px;
+    &__text{
+        width: 500px;
+        height: 100px;
+        margin-left: 350px;
+        margin-top: 190px;
+        &__h1{
+            text-align: center;
+            color: white;
+            font-family: sans-serif;
+        }
+        &__p{
+            text-align: center;
+            color: white;
+            font-family: sans-serif;
+        }
+    }
+    &__boxwr{
+        display: flex;
+        margin-left: 150px;
+        margin-top: 112px;
+        width: 1000px;
+        height: 380px;
+        border: 2px;
+        gap: 40px;
+        &__box{
+            width: 300px;
+            height: 410px;
+            background: #0E8784;
+            border-radius: 13px;
+
+            &__img{
+                margin-left: 113px;
+                margin-top: 85px;
+            }
+            &__h1{
+                text-align: center;
+                margin-top: 30px;
+                color: #FEFCF7;
+            }
+            &__p{
+                text-align: center;
+                color: #FEFCF7;
+            }
+        }
+    }
+}
+.how{
+    &__img1{
+        margin-left: 140px;
+        margin-top: 300px;
+    }
+    &__divh{
+        display: flex;
+        gap: 37px;
+        margin-top: 10px;
+        margin-left: 133px;
+    &__div{
+        width: 300px;
+        height: 260px;
+        border: 2px solid rgb(255, 255, 255);
+        &__h1{
+            font-size: 72px;
+            color:#FDD6BA;
+        }
+        &__h3{
+            font-size: 32px;
+            color:#333D4B;
+        }
+        &__p{
+            font-size: 16px;
+            color:#333D4B;
+        }
+    }
+    }
+        &__btn1{
+        width: 217px;
+        height: 56px;
+        background: #66D2CF;
+        border-radius: 6px;
+        border: 0px;
+        font-size: 18px;
+        color: white;
+        margin-top: 29px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-top: 180px;
+        margin-left: 128px;
+    }
+}
+.btt{
+    width: 1282px;
+    height: 100px;
+    border: 2px solid #2C343E;
+    background: #2C343E;
+    margin-top: 40px;
+    .nav{
+    display: flex;
+    margin-left: 60px;
+    &__img1{
+        width: 250px;
+        height: 25px;
+        margin-top: 30px;
+        margin-left: 20px;
+    }
+    &__ul{
+        display: flex;
+        margin-left: 60px;
+        margin-top: 37px;
+        gap: 40px;
+        &__li{
+            &__a{
+            color: rgb(74, 74, 74);
+        }
+        }
+
+    }
+    &__img2{
+        width: 120px;
+        height: 20px;
+        margin-top: 37px;
+        margin-left: 370px;
+    }
+    } 
+}
+}

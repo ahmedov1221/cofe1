@@ -1,0 +1,132 @@
+* {
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  width: 1282px;
+  height: 3642px;
+  margin: 0 auto;
+  border: 1px solid rgb(255, 252, 252);
+}
+.wrapper .nav {
+  display: flex;
+  margin-bottom: 30px;
+}
+.wrapper .nav__ul {
+  display: flex;
+  margin-left: 670px;
+  gap: 40px;
+}
+.wrapper .nav__ul__li__a {
+  color: rgb(74, 74, 74);
+}
+.wrapper .div1 {
+  width: 1280px;
+  height: 450px;
+  padding-top: 110px;
+  padding-left: 80px;
+}
+.wrapper .div1__h11 {
+  font-size: 40px;
+  color: white;
+}
+.wrapper .div1__p1 {
+  font-size: 16px;
+  color: #FEFCF7;
+}
+.wrapper .div3 {
+  width: 1100px;
+  height: 700px;
+  display: flex;
+}
+.wrapper .div3__img2 {
+  margin-left: 130px;
+  margin-top: 120px;
+}
+.wrapper .div3__div2 {
+  width: 540px;
+  height: 260px;
+  border: 3px solid rgb(255, 255, 255);
+  margin-top: 230px;
+  margin-left: 100px;
+}
+.wrapper .div3__div2__h1 {
+  color: #333D4B;
+}
+.wrapper .div3__div2__p {
+  color: #333D4B;
+}
+.wrapper .div4 {
+  width: 1280px;
+  height: 474px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(49, 49, 49);
+  border-radius: 10px;
+  margin-top: 300px;
+  display: flex;
+}
+.wrapper .div4__img {
+  width: 445px;
+  height: 474px;
+  margin-top: -100px;
+  margin-left: 100px;
+  border-radius: 10px;
+}
+.wrapper .div4__ctn {
+  width: 540px;
+  height: 210px;
+  margin-top: 80px;
+  margin-left: 110px;
+}
+.wrapper .div4__ctn__h1 {
+  font-size: 40px;
+  color: white;
+}
+.wrapper .div4__ctn__p {
+  font-size: 16px;
+  color: white;
+}
+.wrapper .imgf {
+  margin-top: 90px;
+  margin-left: 50px;
+}
+.wrapper .div5 {
+  display: flex;
+  gap: 99px;
+  margin-left: 130px;
+  margin-top: 60px;
+}
+.wrapper .btt {
+  width: 1282px;
+  height: 100px;
+  border: 2px solid #2C343E;
+  background: #2C343E;
+  margin-top: 40px;
+}
+.wrapper .btt .nav {
+  display: flex;
+  margin-left: 60px;
+}
+.wrapper .btt .nav__img1 {
+  width: 250px;
+  height: 25px;
+  margin-top: 30px;
+  margin-left: 20px;
+}
+.wrapper .btt .nav__ul {
+  display: flex;
+  margin-left: 60px;
+  margin-top: 37px;
+  gap: 40px;
+}
+.wrapper .btt .nav__ul__li__a {
+  color: rgb(74, 74, 74);
+}
+.wrapper .btt .nav__img2 {
+  width: 120px;
+  height: 20px;
+  margin-top: 37px;
+  margin-left: 370px;
+}/*# sourceMappingURL=2da.css.map */
