@@ -6,9 +6,10 @@
 
 .wrapper {
   width: 1282px;
+  color: white;
   height: 3642px;
   margin: 0 auto;
-  border: 1px solid rgb(255, 252, 252);
+  border: 1px solid white;
 }
 .wrapper .nav {
   display: flex;
